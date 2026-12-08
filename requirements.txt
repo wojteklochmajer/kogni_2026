@@ -6,3 +6,4 @@ torch
 transformers
 gensim
 matplotlib
+seqeval
